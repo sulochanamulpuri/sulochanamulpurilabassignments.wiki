@@ -37,3 +37,34 @@ answer:
 Output screens:
 
 1:login page which contains username and password ,only registered users can login
+![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/3rd%20assignment/documentation/lab3rd%201st.PNG)
+
+
+
+>if the users are not registered the following error message will be generated
+![error](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/3rd%20assignment/documentation/3rd%205th.PNG)
+
+
+
+>Registration page-where the user will be given details
+
+![reg](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/3rd%20assignment/documentation/3rd%203rd.PNG)
+
+>if some details are missing the following error message will be generated
+![error2](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/3rd%20assignment/documentation/3rd%204th.PNG)
+
+
+
+
+
+>after user succesfully registered, he will be redirected to the login page again ,where he need to enter login details which was stored in local storage
+
+
+
+>if the user wants to sign in with google, he can press sign in with google in login page 
+
+
+![google](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/3rd%20assignment/documentation/3rd.PNG)
+
+
+>After Login it will redirect to mashup page
