@@ -16,7 +16,7 @@ Question:
 1.OAuth Login & Registration Create Login to your application using Social login by using any of the OAuth 2.0 Service from Social Networking Service Providers like (Facebook, Google, LinkedIn,Yahoo, Twitter, Instagram, etc.)
 
 answer:
-(https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/3rd%20assignment/documentation/3rd%20asignment%201st.PNG)
+![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/3rd%20assignment/documentation/3rd%20asignment%201st.PNG)
 
 
 >if user want to register then,
