@@ -85,6 +85,6 @@ and select translate word
 
 
 
+>source code links
 
-source cod link-
-[https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/tree/master/3rd%20assignment/source]
+https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/tree/master/3rd%20assignment/source
