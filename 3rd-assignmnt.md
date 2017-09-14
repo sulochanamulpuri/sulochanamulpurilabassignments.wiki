@@ -78,8 +78,8 @@ and then press search button
 
 
 
->To translate the keyword we enter ,select the language you want to translate
-and select translate word
+>To translate the keyword that we enter ,select the language you want to translate
+and select click here to translate.
 
 ![last](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/3rd%20assignment/documentation/translated.PNG)
 
