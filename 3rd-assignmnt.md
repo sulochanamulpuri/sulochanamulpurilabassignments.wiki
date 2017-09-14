@@ -68,3 +68,18 @@ Output screens:
 
 
 >After Login it will redirect to mashup page
+![mash](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/3rd%20assignment/documentation/mash1.PNG)
+
+
+>user can search the video 
+here i have searched for cat 
+and then press search button
+![search](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/3rd%20assignment/documentation/catsearch.PNG)
+
+
+
+>To translate the keyword we enter ,select the language you want to translate
+and select translate word
+
+![last](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/3rd%20assignment/documentation/translated.PNG)
+
