@@ -80,6 +80,7 @@ and then press search button
 
 >To translate the keyword that we enter ,select the language you want to translate
 and select click here to translate.
+>translated word will b displayed at down.
 
 ![last](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/3rd%20assignment/documentation/translated.PNG)
 
