@@ -23,8 +23,11 @@ The register page consists of username,password,reenter password,mail id, phone 
 
 ![2nd](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/4th%20assignment/documentation/2nd.PNG)
 
-Then,user can also  sign in with google, 
-![4th](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/4th%20assignment/documentation/3rd.PNG)
+Then,user can also  sign in with google
+
+
+
+![sth](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/4th%20assignment/documentation/3rd.PNG)
 
 
 
