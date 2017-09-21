@@ -23,13 +23,18 @@ The register page consists of username,password,reenter password,mail id, phone 
 
 ![2nd](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/4th%20assignment/documentation/2nd.PNG)
 
+
+2)OAuth Login:Design a login through any of the OAuth 2.0 service provide d by the Social Network Service Provider like Facebook,Gmail, Twitter etc.
+Answer:
+
 Then,user can also  sign in with google
 
 
 
 ![sth](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/4th%20assignment/documentation/3rd.PNG)
 
-
+3)Create an Android Application that uses any API of choice from the following page.
+Answer:
 
 After sign in ,it will redirect to maps api
 
