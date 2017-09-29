@@ -28,7 +28,11 @@ on clicking image it will redirect to the following activity
 where you can upload pic using upload a capture image button
 
 ![4th](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/5th%20assignment/documentation/4th.PNG)
+ 
 
+and also you can select photo from gallery,
+
+![5th](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/5th%20assignment/documentation/5th.png)
 
 The following predicted details of that particular image will be displayed 
 
