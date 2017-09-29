@@ -12,11 +12,19 @@ WIREFRAMES:
 
 ![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/5th%20assignment/documentation/FIRST.PNG)
 
+
 ->specifications of that image is displayed
+
 
 ![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/5th%20assignment/documentation/SECOND.PNG)
 
+
+
+
 -location for that highest specification is displayed
+
+
+
 ![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/5th%20assignment/documentation/THIRD.PNG)
 
 
@@ -40,9 +48,7 @@ It will redirect to uploading options,
 ![2nd](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/5th%20assignment/documentation/5th.png)
 
 
-click a picture ,then the following screen will be displayed
 
-![3rd](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/5th%20assignment/documentation/3rd.PNG)
 
 
 The following predicted details or specifications of that particular image will be displayed 
