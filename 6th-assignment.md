@@ -197,7 +197,7 @@ Registration wireframe
 
 
 source code link:
-https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/wiki/6th-assignment/source
+https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/tree/master/6th%20assignment/source/Foodiee/Foodiee
 
 
 
