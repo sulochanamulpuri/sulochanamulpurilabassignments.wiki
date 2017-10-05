@@ -22,11 +22,75 @@ First of all create login page,which consists of username and password,user cn r
 
 
 ->Register page
+
 ![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/6th%20assignment/documentation/snep%202.PNG)
 
 
 ->respective android application view,
+
+
 ![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/6th%20assignment/documentation/snepi2.PNG)
+
+
+
+->register page validations
+
+![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/6th%20assignment/documentation/snepi3.PNG)
+
+
+![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/6th%20assignment/documentation/snepi4.PNG)
+
+
+
+->After login in,it will redirect to food api,
+
+![2nd](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/6th%20assignment/documentation/Screen%20Shot%202017-10-04%20at%2010.19.05%20PM.png)
+
+
+
+->corresponding android,
+
+![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/6th%20assignment/documentation/c.PNG)
+
+
+
+->user can select the item and location
+then list of restaurants will be listed.
+
+
+![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/6th%20assignment/documentation/Screen%20Shot%202017-10-04%20at%2010.21.33%20PM.png)
+
+
+
+
+->coresponding android
+
+
+![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/6th%20assignment/documentation/d.PNG)
+
+
+
+->then if you click the listed restaurant it will b redirected to google api,which shows the location
+
+![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/6th%20assignment/documentation/Screen%20Shot%202017-10-05%20at%201.10.48%20AM.png)
+
+
+
+
+
+
+->2.Write at least 3 unit test cases related to your application.
+
+
+
+
+
+
+
+
+
+
+
 
 
 
