@@ -27,7 +27,7 @@ Registration wireframe
 
 
 
-->First of all create login page,which consists of username and password,user cn register by pressing register button.
+->First of all create login page,which consists of username and password,user can register by pressing register button.
 
 
 ![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/6th%20assignment/documentation/snepi1.PNG)
@@ -149,7 +149,7 @@ Registration wireframe
 
 
 
-![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/6th%20assignment/documentation/Screen%20Shot%202017-10-04%20at%2010.21.33%20PM.png
+![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/6th%20assignment/documentation/Screen%20Shot%202017-10-04%20at%2010.21.33%20PM.png)
 
 
 
