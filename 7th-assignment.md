@@ -7,7 +7,8 @@ CLASS ID: 25
 UMKC Student ID: 16251248
 
 
-->  Extend your application created in Lab tutorial 6 with the following: 
+->  Extend your application created in Lab tutorial 6 with the following:
+ 
 ->Use at least one cordova plugin related to your project 
 ->Use Yslow to analyse the performance of all your htmls
 ->Deploy your application to your android device
@@ -17,7 +18,8 @@ UMKC Student ID: 16251248
 Wireframes:
 
 
-login wireframe
+login wireframe:
+
 
 
 ![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/6th%20assignment/documentation/WF%20Login.jpg)
@@ -181,14 +183,20 @@ Registration wireframe
 
 
 
-->first of all ,a command prompt will display
-![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/7TH.PNG)
+![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/last%20ionic.PNG)
+
+
+->corresponding android
+![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/cordin.PNG)
 
 
 ->then result,
 
-![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/7TH2.PNG)
+![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/lastionic2.PNG)
 
+->corresponding android
+
+![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/cordin2.PNG)
 
 ->then navigation to the the maps will be done
 
