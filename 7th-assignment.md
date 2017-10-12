@@ -164,12 +164,6 @@ Registration wireframe
 
 
 ->coresponding android
-
-
-
-
-
-
 ![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/d.PNG)
 
 
@@ -194,8 +188,8 @@ Registration wireframe
 
 ![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/lastionic2.PNG)
 
-->corresponding android
 
+->corresponding android
 ![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/cordin2.PNG)
 
 ->then navigation to the the maps will be done
