@@ -174,13 +174,6 @@ Registration wireframe
 
 
 
-->then if you click the listed restaurant it will b redirected to google api,which shows the location
-
-
-
-
-![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/6th%20assignment/documentation/Screen%20Shot%202017-10-05%20at%201.10.48%20AM.png)
-
 
 
 
