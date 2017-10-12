@@ -15,6 +15,10 @@ UMKC Student ID: 16251248
 
 
 
+->In the previous assignment ,i have created login and register pages along with food api ,Now i extend this application to geolocation api and getting near by restaurants and getting pictures of that.And also i have analysed performance through Yslow.
+
+
+
 Wireframes:
 
 
@@ -166,36 +170,50 @@ Registration wireframe
 
 
 
-->then if you click the listed item it will b redirected to geolocation api,which shows the coordinates of the location of that item.
+->then if you click the listed item it will b redirected to geolocation api,which shows the coordinates.
+
+![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/ionic.PNG)
 
 
+->respective android view.
 
-![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/last%20ionic.PNG)
+![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/cordin.PNG)
 
 
 ->corresponding android
 ![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/cordin.PNG)
 
 
-->then result,
+->then you can check near by restaurants 
 
-![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/lastionic2.PNG)
+![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/resta.PNG)
 
 
 ->corresponding android
-![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/cordin2.PNG)
+![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/resta2andr.PNG)
 
-->then navigation to the the maps will be done
+->then the details of that restaurant is given,
 
-![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/snepi3%20(1).PNG)
+![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/resta2.PNG)
 
-![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/snepi3%20(2).PNG)
+
 
 ->Respective android view, 
-![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/snepi1%20(1).PNG)
+![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/resta3and.PNG)
 
 
-![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/snepi1%20(1).PNG)
+
+->if you click restaurant name,the picture will be displayed
+![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/rest3.PNG)
+
+
+
+->Android View
+
+![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/restalast%20andr.PNG)
+
+
+
 
 
 
