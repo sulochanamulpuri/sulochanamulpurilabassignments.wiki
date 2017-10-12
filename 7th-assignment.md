@@ -175,11 +175,6 @@ Registration wireframe
 ![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/ionic.PNG)
 
 
-->respective android view.
-
-![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/cordin.PNG)
-
-
 ->corresponding android
 ![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/cordin.PNG)
 
