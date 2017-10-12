@@ -131,13 +131,6 @@ Registration wireframe
 
 
 ->corresponding android,
-
-
-
-
-
-
-
 ![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/7th%20assignment/documentation/c.PNG)
 
 
