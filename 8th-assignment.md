@@ -17,8 +17,7 @@ Try to use a different web service and create some good use case.
 
 Application should have good UI/UX.
 
-
-
+___
 
 Created a Node Mashup project which uses an user-defined private service that consists of these 2 public REST services:
 
@@ -55,7 +54,7 @@ Food Details 2
 Node Service:
 
 
-![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/8th%20assignment/documentation/NodeService.PNG)
+![1st](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/8th%20assignment/documentation/NodeService.png)
 
 
 Private Service-Code Snippet:
