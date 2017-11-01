@@ -23,19 +23,19 @@ The corresponding json data be
 
 We will be entering name or keyword in textbox and press search  button
 then,the related names will be displayed along with the phone numbers.
-![a](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/9th%20assignment/Documentation/first.JPEG)
+![a](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/9th%20assignment/Documentation/first.jpeg)
 
 
 
 
 Database will be created and data i.e the person record data will be stored in it.
-![a](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/9th%20assignment/Documentation/second.JPEG)
+![a](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/9th%20assignment/Documentation/second.jpeg)
 
 
 
 On deleting a particular person record it automatically deletes in the database and same to updates. 
 
-![a](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/9th%20assignment/Documentation/third.JPEG)
+![a](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/9th%20assignment/Documentation/third.jpeg)
 
 
 
