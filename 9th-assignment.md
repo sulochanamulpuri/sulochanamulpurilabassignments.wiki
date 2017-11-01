@@ -29,13 +29,13 @@ then,the related names will be displayed along with the phone numbers.
 
 
 Database will be created and data i.e the person record data will be stored in it.
-![a](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/9th%20assignment/Documentation/second.jpeg)
+![a](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/9th%20assignment/Documentation/first.jpeg)
 
 
 
 On deleting a particular person record it automatically deletes in the database and same to updates. 
 
-![a](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/9th%20assignment/Documentation/first.jpeg)
+![a](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/9th%20assignment/Documentation/second.jpeg)
 
 
 
