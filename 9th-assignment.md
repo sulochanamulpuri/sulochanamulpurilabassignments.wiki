@@ -23,19 +23,19 @@ The corresponding json data be
 
 We will be entering name or keyword in textbox and press search  button
 then,the related names will be displayed along with the phone numbers.
-![a](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/9th%20assignment/Documentation/first.JPG)
+![a](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/9th%20assignment/Documentation/first.JPEG)
 
 
 
 
 Database will be created and data i.e the person record data will be stored in it.
-![a](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/9th%20assignment/Documentation/second.JPG)
+![a](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/9th%20assignment/Documentation/second.JPEG)
 
 
 
 On deleting a particular person record it automatically deletes in the database and same to updates. 
 
-![a](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/9th%20assignment/Documentation/third.JPG)
+![a](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/9th%20assignment/Documentation/third.JPEG)
 
 
 
@@ -45,7 +45,7 @@ Create Operations
 
 Create or insert operations add new documents to a collection. If the collection does not currently exist, insert operations will create the collection.
 
-![a](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/9th%20assignment/Documentation/snepi1.JPG)
+![a](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/9th%20assignment/Documentation/snepi1.PNG)
 
 
 
@@ -64,7 +64,7 @@ Update operations modify existing documents in a collection. MongoDB provides th
 
 
 
-![a](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/9th%20assignment/Documentation/snepi2.JPG)
+![a](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/9th%20assignment/Documentation/snepi2.PNG)
 
 You can observe legends is getting deleted from database,if choosen delete operation and that is also updated in database.
 
