@@ -35,7 +35,6 @@ Database will be created and data i.e the person record data will be stored in i
 
 On deleting a particular person record it automatically deletes in the database and same to updates. 
 
-![a](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/9th%20assignment/Documentation/snepi%20.png)
 
 ![a](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/9th%20assignment/Documentation/second.jpeg)
 
