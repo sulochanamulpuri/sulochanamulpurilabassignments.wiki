@@ -1,0 +1,2 @@
+1)Create arestapplication and deploy it on smart watch emulator.
+2)Create a NodeJS mash up application and deploy onany of the available public cloud platforms likeHeroku, AWS, Google Cloud Platformor Microsoft Azurealso share the link in the wiki page.
