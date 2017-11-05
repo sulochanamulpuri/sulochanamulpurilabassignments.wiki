@@ -11,7 +11,10 @@
 
 
 ->created an android application which coverts currency from dollars to INR,and deployed it in smart watch.
+
+
 ![2nd](https://github.com/sulochanamulpuri/sulochanamulpurilabassignments/blob/master/10%20th%20assignment/documentation/snepi1%20(2).png)
+
 
 
 ->user will be entering currency amount in dollars,in the text field
